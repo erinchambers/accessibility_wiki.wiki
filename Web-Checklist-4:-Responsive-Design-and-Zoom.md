@@ -56,7 +56,8 @@ viewing in mobile or zoom conditions.
 
 #### Zoom
 
-- **Text resize/zoom:**
+- **Text resize/zoom:
+
     o The page SHOULD be functional when only the
        text is magnified to 200% of its initial size.
     o The page SHOULD be readable when only the
@@ -64,7 +65,8 @@ viewing in mobile or zoom conditions.
     o The spacing between letters, words, lines of text,
        and paragraphs MUST be adjustable without loss
        of content or functionality.
-- **Content reflow:**
+- **Content reflow:
+
     o Content MUST NOT require scrolling in two
        directions (both vertically and horizontally) —
        even when the viewport is set or zoomed to 320
@@ -74,7 +76,8 @@ viewing in mobile or zoom conditions.
        essential to the usage or meaning of the content.
 - **Mobile zoom:** The page MUST allow users to zoom in
     on mobile devices.
-- **Magnification visual quality:**
+- **Magnification visual quality:
+
     o Text SHOULD magnify losslessly, or with minimal
        visual degradation, to retain readability.
     o Icons and graphics SHOULD magnify losslessly, or
@@ -92,5 +95,4 @@ viewing in mobile or zoom conditions.
 - **The click/touch target size** SHOULD be large enough
     to facilitate easy use with a finger, without risking
     activating an adjacent link or button.
-
 

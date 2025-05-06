@@ -25,20 +25,22 @@ submit data when necessary.
 
 ### Mouse Input
 
-**Click Target Size**
+#### Click Target Size
 
 - The click target size SHOULD be large enough to
     facilitate easy use with a mouse (including for users
     with tremors or limited dexterity) without risking
     activating an adjacent link or button.
 
-**Visual Hover Indicator**
+#### Visual Hover Indicator
+
 - An enhanced visual hover indicator SHOULD be
 provided.
 - The mouse cursor icon on hover SHOULD correspond
 to the type of action allowed by the element.
 
-**Pointer Cancellation**
+#### Pointer Cancellation
+
 - For functionality that can be operated using a single-
 pointer, at least one of the following MUST be true:
 no down-event, can abort/undo, up reversal, or
@@ -46,17 +48,19 @@ essential.
 
 ### Keyboard Input
 
-**Tab Focusability**
+#### Tab Focusability
 
 - Links, buttons, and interactive controls MUST be
     keyboard-focusable.
 
-**Tab Order**
+#### Tab Order
+
 - The navigation order of focusable elements (links,
 form elements, etc.) MUST be logical and intuitive.
 - tabindex of positive values SHOULD be avoided.
 
-**Visual Focus Indicator**
+#### Visual Focus Indicator
+
 - All focusable elements MUST have a visual focus
     indicator when in focus.
 - Focusable elements SHOULD have enhanced visual
@@ -68,18 +72,21 @@ form elements, etc.) MUST be logical and intuitive.
     least 3px by 3px) against the background) SHOULD
     be at least 3 to 1.
 
-**Keyboard Functionality**
+#### Keyboard Functionality
+
 - Functionality MUST be available using the keyboard,
 unless the functionality cannot be accomplished in
 any known way using a keyboard.
 
-**Keyboard Traps**
+#### Keyboard Traps
+
 - Keyboard focus MUST NOT be locked or trapped in a
 particular page element and the user MUST be able
 to navigate to and from all navigable page elements
 using only a keyboard.
 
-**Focus Management During Interactions**
+#### Focus Management During Interactions
+
 - The focus MUST be purposely moved or set (via
 JavaScript) onto the appropriate element when the
 user's action requires a change of context or location
@@ -91,12 +98,14 @@ page.
 element MUST contain discernible text (either
 standard text or programmatically-associated text).
 
-**Keyboard Shortcuts**
+#### Keyboard Shortcuts
+
 - Page-specified shortcut keys and accesskeys MUST
 NOT conflict with existing keyboard shortcuts in the
 browser, operating system, or assistive technologies.
 
-**Giving Users Keyboard Instructions**
+#### Giving Users Keyboard Instructions
+
 - When custom keyboard behavior is required to use a
 component, keyboard instructions MUST be
 provided.
@@ -104,39 +113,42 @@ provided.
 to interact with may be confusing to users, so you
 MAY provide keyboard instructions.
 
-
 # Summary and Checklist: Device-Independent User Input Methods
 
 Page **2** of **2** Version 2020.03. 16
 
 ### Touch Input
 
-**Touch Functionality**
+#### Touch Functionality
 
 - Functionality MUST be available using standard
     touch methods, unless the functionality cannot be
     accomplished in any known way using a touch
     device.
 
-**Touch Functionality with Screen Reader Turned on**
+#### Touch Functionality with Screen Reader Turned on
+
 - Functionality MUST be available using screen reader
 touch methods, unless the functionality cannot be
 accomplished in any known way using a touch
 device.
 
-**Touch Target Size**
+#### Touch Target Size
+
 - The click/touch target size SHOULD be large enough
 to facilitate easy use with a finger, without risking
 activating an adjacent link or button.
 
-**Focus Trap**
+#### Focus Trap
+
 - Touch/gesture focus MUST NOT be locked or
 trapped in a particular page element and the user
 MUST be able to navigate to and from all navigable
 page elements using standard touch actions or
 gestures.
 
-**Pointer Gestures**
+#### Pointer Gestures
+
 - All functionality that uses multipoint or path-based
 gestures for operation MUST be operable with a
 single pointer without a path-based gesture, unless a
@@ -152,21 +164,23 @@ multipoint or path-based gesture is essential.
 
 ### Motion, Disappearing Content, and Transitions
 
-**Motion Actuation**
+#### Motion Actuation
+
 - Functionality that can be operated by device or user
     motion MUST also be operable by user interface
     components and MUST allow the ability to disable
     motion actuation.
 
-**Transitions**
+#### Transitions
+
 - Transitions MUST NOT interfere with reading or
 interaction, unless the interference is brief.
 - Transition effects SHOULD be kept to a minimum (to
 avoid nausea, dizziness, annoyance, etc.).
 - Transitions SHOULD avoid parallax effects.
 
-**Moving or Disappearing Content**
+#### Moving or Disappearing Content
+
 - Content SHOULD NOT move in a way that makes
 interactive elements difficult to activate.
-
 

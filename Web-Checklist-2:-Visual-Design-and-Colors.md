@@ -85,7 +85,6 @@ desktop to mobile phone, and browser zoom levels.
 - The design SHOULD draw attention to the intended
     visual focus.
 
-
 ## Summary and Checklist: Visual Design and Colors
 
 Page **2** of **2** Version 2020. 05.
@@ -131,5 +130,4 @@ Page **2** of **2** Version 2020. 05.
 - When additional content is triggered on pointer
     hover or on keyboard focus, that additional content
     MUST be dismissible, hoverable, and persistent.
-
 

@@ -10,7 +10,7 @@ accessibility API methods of non-HTML objects
 
 ### Image Alt Text
 
-**Informative Images**
+#### Informative Images
 
 - Images that convey content MUST have
     programmatically-discernible alternative text.
@@ -23,13 +23,17 @@ accessibility API methods of non-HTML objects
 - The length of the alternative text for informative
     images SHOULD be concise (no more than about 250
     characters).
-**Decorative or Redundant Images**
+
+#### Decorative or Redundant Images
+
 - Images that do not convey content, are decorative,
 or are redundant to content that is already conveyed
 in text MUST be given null alternative text (alt=""),
 ARIA role="presentation", or implemented as CSS
 backgrounds.
-**Actionable Images**
+
+#### Actionable Images
+
 - All actionable images (e.g., links, buttons, controls)
 MUST have alternative text.
 - The alternative text for actionable images MUST be
@@ -41,9 +45,8 @@ identify the element as a link, graphic, or image.
 images SHOULD be concise (no more than about 250
 characters).
 
-```
-Form Inputs type="image"
-```
+#### Form Inputs type="image"
+
 - Form inputs with type="image" MUST have
     alternative text.
 - The alternative text for form inputs with
@@ -52,14 +55,18 @@ Form Inputs type="image"
 - The length of the alternative text for inputs with
     type="image" SHOULD be concise (no more than
     about 250 characters).
-**Animated Images**
+
+#### Animated Images
+
 - A method MUST be provided to pause, stop, or hide
 any prerecorded video-only content that begins
 playing automatically and which lasts more than 5
 seconds.
 - Animated images MUST NOT flash or flicker more
 than 3 times per second.
-**Complex Images - Extended Descriptions**
+
+#### Complex Images - Extended Descriptions
+
 - Complex images MUST be briefly described using alt
 text AND MUST have a more complete long
 description.
@@ -67,14 +74,18 @@ description.
 long description) SHOULD be visible to sighted users.
 - The long description SHOULD be programmatically
 associated with the image.
-**Images of Text**
+
+#### Images of Text
+
 - An image MUST NOT include informative text if an
 equivalent visual presentation of the text can be
 rendered using real text.
 - Images MUST NOT include informative text, unless
 the text is essential (such as a logo), or the font, size,
 color, and background are customizable.
-**CSS Background Images**
+
+#### CSS Background Images
+
 - Purely decorative or redundant CSS images SHOULD
 NOT have a text alternative in the HTML content.
 - The alternative text for informative or actionable CSS
@@ -85,10 +96,9 @@ informative or actionable CSS images MUST
 adequately and accurately describe the purpose of
 the image.
 
-
 ### Image Alt Text (continued)
 
-**Image Maps**
+#### Image Maps
 
 - The alternative text for the <img> of a client-side
     image map MUST be available as programmatically-
@@ -118,14 +128,16 @@ the image.
 
 ### SVG
 
-**SVG as img src**
+#### SVG as img src
 
 - All SVG <img> elements SHOULD be set to
     role="img".
 - All informative or actionable SVG <img> elements
     MUST have meaningful, concise alternative text (via
     alt, aria-label, or aria-labelledby).
-**Inline SVGs**
+
+#### Inline SVGs
+
 - All <svg> elements MUST be set to role="img".
 - All informative or actionable <svg> elements MUST
 have meaningful alternative text (via the <title>
@@ -137,16 +149,19 @@ MUST be programmatically associated with the
 a screen reader MUST be associated with the <svg>
 element using aria-labelledby.
 
-```
-Inline SVGs (continued)
-```
+#### Inline SVGs (continued)
+
 - The total number of characters of alt text associated
     with the <svg> element SHOULD NOT exceed 250
     characters.
-**Embedded SVGs**
+
+#### Embedded SVGs
+
 - SVG SHOULD NOT be embedded via <object> or
 <iframe>.
-**Complex Alternative Text**
+
+#### Complex Alternative Text
+
 - Complex <svg> images MUST have meaningful,
 concise alternative text AND MUST have a more
 complete long description.
@@ -160,19 +175,24 @@ programmatically associated with the <svg> element
 (including <title> and <desc>) for the <svg>
 element SHOULD be concise (no more than about
 250 characters).
-**Text in SVGs**
+
+#### Text in SVGs
+
 - Text within <svg> elements SHOULD be eliminated
 OR SHOULD be kept to a minimum.
 - All informative <text> elements inside <svg>
 elements MUST be referenced in the alternative text
 of the <svg> element, or in a long description.
-**SVG Color Contrast**
+
+#### SVG Color Contrast
+
 - SVG images SHOULD include a base background
 color behind the important parts of the image, at a
 minimum.
 - SVG images SHOULD be styled to ensure
 compatibility with Windows High Contrast Mode
-**Animated SVG Content**
+**Animated SVG Content
+
 - SVG animations SHOULD use JavaScript, rather than
 the <animate> element.
 - SVG animations MUST not flash or blink at a rate of 3
@@ -184,10 +204,9 @@ animation.
 - SVG animations SHOULD NOT distract the user from
 the main purpose of the web content.
 
-
 ### SVG (continued)
 
-**Interactive SVGs**
+#### Interactive SVGs
 
 - Interactive <svg> objects MUST be fully keyboard-
     accessible.
@@ -269,5 +288,4 @@ the main purpose of the web content.
 - EPUB documents SHOULD adhere to the additional
     accessibility principles in the EPUB Accessibility
     specification.
-
 

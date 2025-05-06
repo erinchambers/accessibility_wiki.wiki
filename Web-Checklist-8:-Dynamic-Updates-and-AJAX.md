@@ -6,7 +6,7 @@ Page **1** of **2** Version 2020.03.
 
 # Summary
 
-**Dynamic Content:** Silence is bad. When screen reader
+#### Dynamic Content:** Silence is bad. When screen reader
 users activate a feature (link, button, control, etc.), or
 when an important part of the content changes, they
 need to hear feedback. One of the basic challenges with
@@ -21,13 +21,13 @@ three main options are:
 3. **Use an ARIA live region** to make an
     announcement.
 
-**Time limits:** Make sure to give users enough time to
+#### Time limits:** Make sure to give users enough time to
 complete tasks, or to warn them when their time is
 about to expire, preferably giving them the option to
 extend their time. Don't automatically refresh or reload
 the page.
 
-**AJAX:** Inform users (generally by moving the focus or
+#### AJAX:** Inform users (generally by moving the focus or
 using ARIA live regions) when new is loaded at the
 user's request (such as clicking on a link or button), but
 be careful to not announce too frequently, as in the
@@ -39,7 +39,7 @@ the page (be careful with infinite scrolling).
 
 ## Notifying Users of Changes
 
-**Status Messages**
+#### Status Messages
 
 - Status messages MUST be programmatically
     determinable through role or properties such that
@@ -48,7 +48,7 @@ the page (be careful with infinite scrolling).
 
 ## Time Limits
 
-**Session Timeout**
+#### Session Timeout
 
 - If there is a session time limit, users MUST be
     warned before the session ends and MUST be given
@@ -59,7 +59,9 @@ the page (be careful with infinite scrolling).
           inactivity that could cause data loss, unless the data
           is preserved for more than 20 hours when the user
           does not take any actions.
-**Timers with Fixed Deadlines**
+
+#### Timers with Fixed Deadlines
+
 - Timers with fixed deadlines SHOULD provide users
 with a dynamic countdown feature, especially if the
 deadline is soon.
@@ -73,28 +75,34 @@ included in the page <title>.
 - If the timing is critical, the dynamic countdown
 timers and alerts SHOULD be included across all
 relevant pages on the site.
-**Auto Refresh/Reload**
+
+#### Auto Refresh/Reload
+
 - The page MUST NOT refresh or reload automatically.
 - A web page MAY notify the user when a refresh is
 recommended.
 
 ## AJAX
 
-**Lazy Loading**
+#### Lazy Loading
+
 - Placeholders for AJAX content SHOULD inform
     screen reader users that the content is loading.
 - "Lazy loading" AJAX content SHOULD NOT be
     announced as it loads.
-**Infinite Scrolling**
+
+#### Infinite Scrolling
+
 - An "infinite scrolling" feature MUST allow users to
 reach all areas of the page with the keyboard.
 - An "infinite scrolling" feature MAY be activated only
 at the user's request.
-**Interstitial Views**
+
+#### Interstitial Views
+
 - Screen reader users MUST be informed when a web
 page launches an interstitial view, a progress
 indicator, or enters into a paused or busy state.
-
 
 ## Summary and Checklist: Dynamic Updates, AJAX, and Single-page Applications
 
@@ -102,7 +110,7 @@ Page **2** of **2** Version 2020.03.
 
 ### AJAX (continued)
 
-**Single Page Applications**
+#### Single Page Applications
 
 - Screen reader users MUST be made aware when
     new "pages" are loaded in single-page applications.
@@ -113,5 +121,4 @@ Page **2** of **2** Version 2020.03.
 - The page MUST respond appropriately when the
     user activates back or forward functionality in the
     browser.
-
 
