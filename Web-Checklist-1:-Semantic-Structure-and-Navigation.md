@@ -1,25 +1,15 @@
 # Checklist: Semantic Structure and Navigation
 
-## Summary
+## Page Title
 
-Screen readers and other assistive technologies rely on
-the underlying semantic markup to convey meaningful
-information about the structure and content of web
-pages. The following is a list of all of the main principles
-covered in this module:
-
-## Checklist
-
-### Page Title
-
-#### Title for Every Page
+### Title for Every Page
 
 - The page `<title>` MUST be present and MUST
     contain text.
 - The page `<title>` MUST be updated when the web
     address changes.
 
-#### Meaningful Page Title
+### Meaningful Page Title
 
 - The page `<title>` MUST be accurate and
 informative.
@@ -33,33 +23,33 @@ describe the result or change of context to the user.
 - The page `<title>` SHOULD match (or be very similar
 to) the top heading in the main content.
 
-### Language
+## Language
 
-#### Primary Language of Page
+### Primary Language of Page
 
 - The primary language of the page MUST be
     identified accurately on the `<html>` element.
 - The primary language of the page MUST be
     identified with a valid value on the `<html>` element.
 
-#### Language of Parts within the Page
+### Language of Parts within the Page
 
 - Inline language changes MUST be identified with a
 valid lang attribute.
 
-#### Language Codes
+### Language Codes
 
 - The language code MUST be valid.
 
-### Landmarks
+## Landmarks
 
-#### Creating Landmarks (HTML 5, ARIA)
+### Creating Landmarks (HTML 5, ARIA)
 
 - Landmarks SHOULD be used to designate pre-
     defined parts of the layout (`<header>`, `<nav>`,
     `<main>`, `<footer>`, etc.).
 
-#### Best Practices for Landmarks
+### Best Practices for Landmarks
 
 - All text SHOULD be contained within a landmark
     region.
@@ -72,19 +62,19 @@ valid lang attribute.
 - The total number of landmarks SHOULD be
     minimized to the extent appropriate for the content.
 
-#### Backward Compatibility
+### Backward Compatibility
 
 - Landmarks SHOULD be made backward compatible.
 
-### General UI Components
+## General UI Components
 
 - In content implemented using markup languages,
     the purpose of User Interface Components, icons,
     and regions MAY be programmatically determinable.
 
-### Headings
+## Headings
 
-#### Real Headings
+### Real Headings
 
 - Text that acts as a heading visually or structurally
     SHOULD be designated as a true heading in the
@@ -92,35 +82,35 @@ valid lang attribute.
 - Text that does not act as a heading visually or
     structurally SHOULD NOT be marked as a heading.
 
-#### Meaningful Text
+### Meaningful Text
 
 - Headings MUST be accurate and informative.
 - Heading text SHOULD be concise and relatively brief.
 
-#### Outline/Hierarchy of Content
+### Outline/Hierarchy of Content
 
 - Headings SHOULD convey a clear and accurate
 structural outline of the sections of content of a web
 page.
 - Headings SHOULD NOT skip hierarchical levels.
 
-#### Heading Level 1 Best Practices
+### Heading Level 1 Best Practices
 
 - The beginning of the main content SHOULD start
 with `<h1>`.
 - Most web pages SHOULD have only one `<h1>`.
 
-### Links
+## Links
 
-#### Designate Links Correctly
+### Designate Links Correctly
 
 - Links MUST be semantically designated as such.
 - Links and buttons SHOULD be designated
     semantically according to their functions.
 
-### Links (continued)
+## Links (continued)
 
-#### Link Text
+### Link Text
 
 - A link MUST have programmatically-discernible text,
     as determined by the accessible name calculation
@@ -132,7 +122,7 @@ with `<h1>`.
     for content that has the same functionality across
     multiple web pages MUST be consistently identified.
 
-#### Links to External Sites, New Windows, Files
+### Links to External Sites, New Windows, Files
 
 - A link that opens in a new window or tab SHOULD
 indicate that it opens in a new window or tab.
@@ -142,21 +132,21 @@ type.
 - A link to an external site MAY indicate that it leads to
 an external site.
 
-#### Visually Distinguishable from Text
+### Visually Distinguishable from Text
 
 - Links MUST be visually distinguishable from
 surrounding text.
 
-#### Visual focus indicator
+### Visual focus indicator
 
 - All focusable elements MUST have a visual focus
 indicator when in focus.
 - Focusable elements SHOULD have enhanced visual
 focus indicator styles.
 
-### Navigation Between Pages
+## Navigation Between Pages
 
-#### Navigation Lists
+### Navigation Lists
 
 - A navigation list SHOULD be designated with the
     `<nav>` element or role="navigation".
@@ -167,16 +157,16 @@ focus indicator styles.
     informing blind users which page within the
     navigation list is the currently active/visible page.
 
-#### Consistency
+### Consistency
 
 - Navigation patterns that are repeated on web pages
 MUST be presented in the same relative order each
 time they appear and MUST NOT change order when
 navigating through the site.
 
-### Navigation Within Pages
+## Navigation Within Pages
 
-#### Skip Navigation Links
+### Skip Navigation Links
 
 - A keyboard-functional "skip" link SHOULD be
     provided to allow keyboard users to navigate directly
@@ -186,21 +176,21 @@ navigating through the site.
 - A skip link MUST be either visible at all times or
     visible on keyboard focus.
 
-#### Table of Contents
+### Table of Contents
 
 - A table of contents for the page MAY be included at
 the top of the content or in the header.
 - If a table of contents for the page is included, it
 SHOULD reflect the heading structure of the page.
 
-#### Reading Order and Tab/Focus Order
+### Reading Order and Tab/Focus Order
 
 - The reading order MUST be logical and intuitive.
 - The navigation order of focusable elements MUST be
 logical and intuitive.
 - tabindex of positive values SHOULD NOT be used.
 
-#### Paginated Views
+### Paginated Views
 
 - A paginated view SHOULD include a visible method
 of informing users which view is the currently
@@ -209,7 +199,7 @@ active/visible view.
 informing blind users which view is the currently
 active/visible view.
 
-#### Single-Key Shortcuts
+### Single-Key Shortcuts
 
 - If a single-character-key shortcut exists, then at least
 one of the following MUST be true: single-character-
@@ -217,13 +207,13 @@ key shortcuts can be turned off, remapped, or are
 only active when the relevant user interface
 component is in focus.
 
-### Tables
+## Tables
 
-#### Semantic Markup for Tabular Data
+### Semantic Markup for Tabular Data
 
 - Tabular data SHOULD be represented in a `<table>`.
 
-#### Table caption/name
+### Table caption/name
 
 - Data tables SHOULD have a programmatically-
 associated caption or name.
@@ -234,59 +224,59 @@ meaningfully, and succinctly.
 unique within the context of other tables on the
 same page.
 
-### Tables (continued)
+## Tables (continued)
 
-#### Table Headers
+### Table Headers
 
 - Table headers MUST be designated with `<th>`.
 - Data table header text MUST accurately describe the
     category of the corresponding data cells.
 
-#### Simple Header Associations
+### Simple Header Associations
 
 - Table data cells MUST be associated with their
 corresponding header cells.
 
-#### Grouped Header Associations
+### Grouped Header Associations
 
 - Table data group headers MUST be associated with
 their corresponding data cell groups.
 
-#### Complex Header Associations
+### Complex Header Associations
 
 - Header/data associations that cannot be designated
 with `<th>` and scope MUST be designated with
 headers plus id.
 
-#### Nested or Split Tables
+### Nested or Split Tables
 
 - Data table headers and data associations MUST NOT
 be referenced across nested, merged, or separate
 tables.
 
-#### Table Summary
+### Table Summary
 
 - A summary MAY be provided for data tables.
 - A data table summary, if provided, SHOULD make
 the table more understandable to screen reader
 users.
 
-#### Layout Tables
+### Layout Tables
 
 - Tables SHOULD NOT be used for the purpose of
 purely visual (non-data) layout.
 - Layout tables MUST NOT contain data table markup.
 
-### Lists
+## Lists
 
-#### Semantic Markup for Lists
+### Semantic Markup for Lists
 
 - Lists MUST be constructed using the appropriate
     semantic markup.
 
-### Iframes
+## Iframes
 
-#### Frame titles
+### Frame titles
 
 - Iframes that convey content to users MUST have a
     non-empty title attribute.
@@ -294,33 +284,33 @@ purely visual (non-data) layout.
 - Frames MUST have a unique title (in the context of
     the page).
 
-#### Page Title Within an Iframe
+### Page Title Within an Iframe
 
 - The source page of an iframe MUST have a valid,
 meaningful `<title>`.
 
-#### Semantic structure across iframes
+### Semantic structure across iframes
 
 - The heading hierarchy of an iframe SHOULD be
     designed to fit within the heading hierarchy of the
     parent document, if possible.
 
-#### Hiding iframes that don't contain meaningful content
+### Hiding iframes that don't contain meaningful content
 
 - Hidden frames or frames that do not convey content
 to users SHOULD be hidden from assistive
 technologies using aria-hidden="true".
 
-### Other Semantic Elements
+## Other Semantic Elements
 
-#### `<strong>` and `<em>`
+### `<strong>` and `<em>`
 
 - Critical emphasis in the text SHOULD be conveyed
     through visual styling.
 - Critical emphasis in the text SHOULD be conveyed in
     a text-based format.
 
-#### `<blockquote>` and `<q>`
+### `<blockquote>` and `<q>`
 
 - The `<blockquote>` element SHOULD be used to
 designate long (block level) quotations.
@@ -329,14 +319,14 @@ for visual styling alone.
 - The `<q>` element (for inline quotations) SHOULD NOT
 be used as the only way to designate quotations.
 
-#### `<code>`, `<pre>`
+### `<code>`, `<pre>`
 
 - Code SHOULD be marked with the `<code>` element
 and styled to look different from non-code text.
 - Blocks of code SHOULD be formatted with the `<pre>`
 element.
 
-#### Strikethrough/Delete and Insert
+### Strikethrough/Delete and Insert
 
 - Strikethrough text SHOULD be marked with the
 `<del>` element.
@@ -349,7 +339,7 @@ with the `<ins>` element.
 supplemented with a text-based method to convey
 the meaning of the insertion.
 
-#### Highlighting (`<mark>`)
+### Highlighting (`<mark>`)
 
 - Highlighted text SHOULD be marked with the `<mark>`
 element.
@@ -357,26 +347,26 @@ element.
 with a text-based method to convey the meaning of
 the highlighting.
 
-### Parsing and Validity
+## Parsing and Validity
 
-#### Complete Start and End Tags
+### Complete Start and End Tags
 
 - In content implemented using markup languages,
     elements MUST have complete start and end tags.
 
-#### Conflicts and duplicates
+### Conflicts and duplicates
 
 - IDs MUST be unique within a web page.
 - Names, when provided, of block level elements (e.g.
 landmarks, tables, iframes, etc.) SHOULD be unique
 within a web page.
 
-#### Parent-child relationships
+### Parent-child relationships
 
 - Markup SHOULD adhere to required parent-child
 relationships of elements and attributes.
 
-#### Deprecated Markup
+### Deprecated Markup
 
 - Deprecated markup SHOULD NOT be used.
 
